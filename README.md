@@ -49,5 +49,5 @@ This repository contains my completed tasks for the **Data Analysis Using Python
 4. Run all cells sequentially.
 
 ## 📫 Contact
-* **LinkedIn:** [Add your LinkedIn profile link here]
-* **Email:** [Add your email here]
+* **LinkedIn:** [https://www.linkedin.com/in/gurubalan-sekar-821888259/]
+* **Email:** [gurubalansekar22@gmail.com]
